@@ -1,7 +1,7 @@
 import 'package:car_route/logic/provider/map_provider.dart';
 import 'package:car_route/logic/service/connectivity_service.dart';
 import 'package:car_route/pages/home_page.dart';
-import 'package:car_route/widgets/flutter_map.dart';
+import 'package:car_route/pages/flutter_map.dart';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
